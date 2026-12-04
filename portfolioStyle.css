@@ -19,7 +19,7 @@ header {
     background: linear-gradient(to bottom, var(--secondary), var(--bg));
 }
 
-h1, h2 {
+h1, h2 , h3{
     color: var(--text);
     text-align: center;
 }
@@ -163,8 +163,21 @@ header h1{
     object-fit: cover;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    width: 50%;
+    margin: 0 auto;
+}
+
+input, textarea {
+    margin-bottom: 0.5em;
+}
+
 footer {
     text-align: center;
     padding: 20px;
     font-size: 12px;
 }
+
